@@ -33,6 +33,7 @@ BR1: Create a software which maintains location, availability, and lending statu
 
 # Use Cases
 * UC1: Log in
+  * FR1: [Log in](https://github.com/ataulahmad/CS690-FinalProject/issues/1)
 * UC2: Add books
 * UC3: Update book status
 * UC4: Show book details
