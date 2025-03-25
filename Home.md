@@ -35,6 +35,13 @@ BR1: Create a software which maintains location, availability, and lending statu
 * UC1: Log in
   * FR1: [Log in](https://github.com/ataulahmad/CS690-FinalProject/issues/1)
 * UC2: Add books
+  * FR2.1: [Add books](https://github.com/ataulahmad/CS690-FinalProject/issues/2)
 * UC3: Update book status
+  * FR3.1: [Book borrowed](https://github.com/ataulahmad/CS690-FinalProject/issues/3)
+  * FR3.2: [Book returned](https://github.com/ataulahmad/CS690-FinalProject/issues/4)
+  * FR3.3: [Update book location](https://github.com/ataulahmad/CS690-FinalProject/issues/5)
 * UC4: Show book details
+  * FR4.1: [Show book status](https://github.com/ataulahmad/CS690-FinalProject/issues/6)
+  * FR4.2: [Show book location](https://github.com/ataulahmad/CS690-FinalProject/issues/7)
 * UC5: Send reminder for overdue books
+  * FR5.1: [Send reminderfor overdue books](https://github.com/ataulahmad/CS690-FinalProject/issues/8)
