@@ -39,10 +39,10 @@ BR1: Create a software which maintains location, availability, and lending statu
 * UC3: Update book status
   * FR3.1: [Book checked out](https://github.com/ataulahmad/CS690-FinalProject/issues/3)
   * FR3.2: [Book returned](https://github.com/ataulahmad/CS690-FinalProject/issues/4)
-* UC4: Show book details
+* UC4: Show book status
   * FR4.1: [Show book status](https://github.com/ataulahmad/CS690-FinalProject/issues/6)
 * UC5: Send reminder for overdue books
-  * FR5.1: [Send reminderfor overdue books](https://github.com/ataulahmad/CS690-FinalProject/issues/8)
+  * FR5.1: [Send reminder for overdue books](https://github.com/ataulahmad/CS690-FinalProject/issues/8)
 
 # Non-Functional Requirements
 * NFR1: [UI must be easy to use](https://github.com/ataulahmad/CS690-FinalProject/issues/9)
