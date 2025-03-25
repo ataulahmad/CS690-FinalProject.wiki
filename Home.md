@@ -27,3 +27,6 @@ Later in the day, Aisha receives a message from a regular patron, who asks if th
 Evening
 
 At the end of the day, Aisha reflects on the library’s challenges. “We’ve built a great community space, but it’s hard to keep everything running smoothly without proper organization,” she sighs.
+
+# Business Requirement
+BR1: Create a software which maintains location, availability, and lending status of the books to track them.
