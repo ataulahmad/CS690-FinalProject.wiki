@@ -45,3 +45,6 @@ BR1: Create a software which maintains location, availability, and lending statu
   * FR4.2: [Show book location](https://github.com/ataulahmad/CS690-FinalProject/issues/7)
 * UC5: Send reminder for overdue books
   * FR5.1: [Send reminderfor overdue books](https://github.com/ataulahmad/CS690-FinalProject/issues/8)
+
+# Non-Functional Requirements
+* NFR1: [UI must be easy to use](https://github.com/ataulahmad/CS690-FinalProject/issues/9)
