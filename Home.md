@@ -32,8 +32,8 @@ At the end of the day, Aisha reflects on the library’s challenges. “We’ve 
 BR1: Create a software which maintains location, availability, and lending status of the books to track them.
 
 # Use Cases
-UC1: Log in
-UC2: Add books
-UC3: Update book status
-UC4: Show book details
-UC5: Send reminder for overdue books
+* UC1: Log in
+* UC2: Add books
+* UC3: Update book status
+* UC4: Show book details
+* UC5: Send reminder for overdue books
