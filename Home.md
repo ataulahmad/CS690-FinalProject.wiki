@@ -46,3 +46,6 @@ BR1: Create a software which maintains location, availability, and lending statu
 
 # Non-Functional Requirements
 * NFR1: [UI must be easy to use](https://github.com/ataulahmad/CS690-FinalProject/issues/9)
+
+# Constraints
+* Use dotnet version 8 and produce a console project as the user interface.
