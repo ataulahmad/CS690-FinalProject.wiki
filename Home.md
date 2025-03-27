@@ -37,7 +37,7 @@ BR1: Create a software which maintains location, availability, and lending statu
 * UC2: Add books
   * FR2.1: [Add books](https://github.com/ataulahmad/CS690-FinalProject/issues/2)
 * UC3: Add Borrower
-  * FR3.1: 
+  * FR3.1: [Add Borrower](https://github.com/ataulahmad/CS690-FinalProject/issues/10)
 * UC4: Update book status
   * FR4.1: [Book checked out](https://github.com/ataulahmad/CS690-FinalProject/issues/3)
   * FR4.2: [Book returned](https://github.com/ataulahmad/CS690-FinalProject/issues/4)
