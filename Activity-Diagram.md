@@ -13,7 +13,7 @@ UC3: Add Customer
 
 UC4: Update book status
 
-![image](https://github.com/user-attachments/assets/7da872c7-cf70-4f7d-82cb-ac1e77fbe414)
+![image](https://github.com/user-attachments/assets/e06f2284-b6fc-4a21-ad64-b5ab9b695c70)
 
 
 UC5: Show book status
