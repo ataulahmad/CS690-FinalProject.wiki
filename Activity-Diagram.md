@@ -18,4 +18,7 @@ UC4: Update book status
 
 UC5: Show book status
 
-UC5: Show book status
+![image](https://github.com/user-attachments/assets/5135b0a4-7c1b-4483-a1c0-2d3730613441)
+
+
+UC6: Send reminder for overdue books
