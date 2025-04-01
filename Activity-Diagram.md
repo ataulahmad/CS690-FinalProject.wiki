@@ -4,4 +4,4 @@ UC1: Log in
 
 UC2: Add books
 
-![image](https://github.com/user-attachments/assets/5463847e-741e-4a0a-8c69-49f82b7c3c5f)
+![image](https://github.com/user-attachments/assets/f160dbd5-3d58-4475-8ab9-d047893bd90d)
