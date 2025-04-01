@@ -22,3 +22,6 @@ UC5: Show book status
 
 
 UC6: Send reminder for overdue books
+
+![image](https://github.com/user-attachments/assets/5b7caeba-aa51-4a98-a626-4644cff50df2)
+
