@@ -8,7 +8,8 @@ UC2: Add books
 
 UC3: Add Customer
 
-![image](https://github.com/user-attachments/assets/b67e8ef5-c1a3-4dbf-aa1a-5c1ead658924)
+![image](https://github.com/user-attachments/assets/228436e5-3b65-48b3-a72e-e4cb240beaf2)
+
 
 UC4: Update book status
 
