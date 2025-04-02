@@ -2,30 +2,34 @@
 # User Interface
 
 ## User Login
- Loop
-    Select Add Book / Check Book
-    if Add Book
-      Enter title / genre / ISBN / Description
-      Save
-     
-    if Check Out Book
-        Search title
-        if book found
-           Check Availability
-           if available 
-              search customer name
-              if customer found
-                 check out for customer
-              if customer not found
-                 add customer
-                 Save
-                 check out for customer
+* Enter username
+* Enter Password
 
-     if Check in Book
-        Search title
-        if book found
-           return book
-           Save
+## Main Flow (Loop)
+* Select from Add Book / Check Book / Quit
+* ### Add Book
+* * Enter title / genre / ISBN / Description
+* * Save / Cancel
 
-     if quit
-        Log out
+
+* ### Check Book     
+* * ### Check Out
+* * * Search title
+* * * if book found
+* * * * Check Availability
+* * * * if book available 
+* * * * * search customer name
+* * * * * * if customer found
+* * * * * * * check out for customer / Cancel
+* * * * * * if customer not found
+* * * * * * * add customer / Cancel
+* * * * * * * checkout for customer / Cancel
+
+* * ### Check In
+* * * Search Book Title
+* * * if book found
+* * * * return book / Cancel
+
+
+* ### Quit
+* * Log out
