@@ -2,7 +2,7 @@
 # User Interface
 
 ## User Login
- > Loop
+ Loop
     Select Add Book / Check Book
     if Add Book
       Enter title / genre / ISBN / Description
