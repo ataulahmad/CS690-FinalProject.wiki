@@ -21,3 +21,7 @@ This document is to show how to run and use a running application.
 * To see the details of a book you have to enter the title as input. If there is a match then you will get the details on screen, otherwise it will say `No Book found!`:
 
   * ![image](https://github.com/user-attachments/assets/c160a0f5-4da9-4bf6-9f02-e09aa133b009)
+
+## Quit
+
+* The program closes when the option Quit is selected.
