@@ -27,6 +27,11 @@ This document is to show how to run and use a running application.
       
     * ![image](https://github.com/user-attachments/assets/4f4b5771-55b3-4e88-8a16-2f0726feb3c6)
 
+  #### Return Book
+    
+    * ![image](https://github.com/user-attachments/assets/ed360380-5470-46eb-82de-910453a69c22)
+
+
 ### Quit
 
 * The program closes when the option Quit is selected.
