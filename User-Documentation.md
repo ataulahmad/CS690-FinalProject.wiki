@@ -28,6 +28,7 @@ This document is to show how to run and use a running application.
   * ![image](https://github.com/user-attachments/assets/1b5f6f8d-d998-4065-8676-cc23768d8f31)
 
   #### Checkout
+    * If the customer doesn't exist in the system then it will be added by entering the customer details.
       
     * ![image](https://github.com/user-attachments/assets/4f4b5771-55b3-4e88-8a16-2f0726feb3c6)
 
