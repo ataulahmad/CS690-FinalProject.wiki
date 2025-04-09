@@ -6,15 +6,16 @@ This document is to show how to run and use a running application.
 
 ## Usage
 
-* You will face a menu to select whether you want to Add Book, Show Book, or Quit
+* After entering your login credentials, you will face a menu to select whether you want to Add Book, Show Book, or Quit
 
-   * ![image](https://github.com/user-attachments/assets/e8e4b9c6-8ec0-48d8-938d-8ff35c3460cb)
+   * ![image](https://github.com/user-attachments/assets/ed5d99b3-9dc4-49ae-9adf-2642043d078e)
 
 ### Add Book
 
 * For Adding Book you will be asked to enter title, genre, isbn, and a description. Then you are asked to select whether you want to add another book or not: 
 
-   * ![image](https://github.com/user-attachments/assets/a4b1a2ec-4aad-4641-bf84-8d01e28bfa97)
+   * ![image](https://github.com/user-attachments/assets/511825bf-24e3-4a81-b0fb-147544174e8c)
+
 
 ### Show Book
 
