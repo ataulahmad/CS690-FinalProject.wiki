@@ -4,6 +4,10 @@ This document is to show how to run and use a running application.
 
 * You can follow the steps in the [deployment documentation](https://github.com/ataulahmad/CS690-FinalProject/wiki/Deployment-Documentation) to run it in your local.
 
+* There are two modes of running the application.
+  * The normal usage without any parameter at program start.
+  * The notify mode: Here you need to enter the start paramater `notify` to start in notification mode. An external scheduler can run periodically and can use this mode to check for due books and notify the customer.
+
 ## Usage
 
 * After entering your login credentials, you will face a menu to select whether you want to Add Book, Show Book, or Quit
